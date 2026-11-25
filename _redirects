@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves clean URLs and slug/index.html natively.
+# No redirects are needed for a new site. Add real 301s here only if URLs ever change.
